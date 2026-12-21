@@ -1,5 +1,11 @@
 # FakeR36S-Ocarina: native Ocarina of Time on a fake R36S
 
+> **This fork** (joao2pf) builds only the goodluckOS app of Ocarina of Time, and adds to FakeR36S-Ocarina:
+> alvesmaicon's 0.1.1 changes (`lus/0004` client-side vertex arrays, `soh/0007` aiming axes in the menu) and
+> `lus/0005`, which has SELECT open the menu only when it is released alone, so the SELECT combinations
+> (save states, quit, frame rate) do not open it too.
+
+
 The Legend of Zelda: Ocarina of Time running natively (no emulator) on the fake R36S / GA36-MB handheld (Allwinner A23 or A33, Mali-400) under [FakeR36S-OS](https://github.com/Eeman1113/FakeR36S-OS) or [goodluckOS](https://github.com/CodeZombie/goodluckOS). Majora's Mask builds too.
 
 This is a fork of [glOSports-harbourmasters](https://github.com/alvesmaicon/glOSports-harbourmasters) by **alvesmaicon**, who did the hard part: an OpenGL ES 2 renderer for [Ship of Harkinian](https://github.com/HarbourMasters/Shipwright) on the Mali-400, the 32-bit ARM fixes and the audio fixes. FakeR36S-Ocarina adds a FakeR36S-OS package (it shows up in EmulationStation under **Ports**) and tuning for the dual-core A23.
